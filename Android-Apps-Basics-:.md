@@ -38,5 +38,5 @@ Appendixes offer explanations of more general topics related to various lessons.
 
 
 ## About sketch and zeplin tools
- graphics resourcs Sin ketch, and export them to zeplin which can covert the resources to a format as importable within Android studio IDE /res directory.
+[androidhivetutorial](https://www.androidhive.info/2018/01/android-app-ui-designing-using-sketch-app-and-zeplin/) graphics resourcs Sin ketch, and export them to zeplin which can covert the resources to a format as importable within Android studio IDE /res directory.
 the tool gnerate the resources to required format [png,jpg or vector] and mask them with the android widgets like buttons/textbox etc . But the tools doesnt support any screen creation.
