@@ -35,3 +35,7 @@ Appendixes offer explanations of more general topics related to various lessons.
 • Appendix B: Everything about colors in Android
 • Appendix C: Everything about sizes and dimensions in Android
 • Appendix D: Comments in XML and Java – it’s crucial to create a documentation of Android app
+
+
+About sketch and zeplin tools
+android-app-ui-designing-using-sketch-app-and-zeplin/[https://www.androidhive.info/2018/01/android-app-ui-designing-using-sketch-app-and-zeplin/]
