@@ -3,8 +3,11 @@ This is a list of all available lessons. More are coming soon.
 Lesson 0: How to create the first Android app (getting started)
 In this lesson set we will install Android Studio to write an app code. And then we will create our  first, very simple Android app. Finally, we will check how this app is looking and working.
 • Lesson 0.1: What you need to become Android app developer (all for free)
+
 • Lesson 0.2: Notepad for Android developers – Eclipse or Android Studio (so called ADT, ADK, IDE or SDK)
+
 • Lesson 0.3: Creating a new app (a new Android Studio project)
+
 • Lesson 0.4: Basic information about structure of a project and Android Studio interface: what is what
 • Lesson 0.5 Previewing app layout on various devices and screen sizes (without having them)
 • Lesson 0.6: Running an Android app in a virtual phone or tablet
