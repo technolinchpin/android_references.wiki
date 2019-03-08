@@ -1,4 +1,4 @@
-http://android4beginners.com/lessons/[URL]
+## http://android4beginners.com/lessons/[URL]
 This is a list of all available lessons. More are coming soon.
 Lesson 0: How to create the first Android app (getting started)
 In this lesson set we will install Android Studio to write an app code. And then we will create our  first, very simple Android app. Finally, we will check how this app is looking and working.
@@ -37,5 +37,5 @@ Appendixes offer explanations of more general topics related to various lessons.
 • Appendix D: Comments in XML and Java – it’s crucial to create a documentation of Android app
 
 
-About sketch and zeplin tools
+## About sketch and zeplin tools
 android-app-ui-designing-using-sketch-app-and-zeplin/[https://www.androidhive.info/2018/01/android-app-ui-designing-using-sketch-app-and-zeplin/]
